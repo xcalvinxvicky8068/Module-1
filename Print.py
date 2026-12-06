@@ -1,2 +1,6 @@
 print("welcome to python programming")
 print("im Naga Vikranth and im from grade 8 in the celestiia school ")
+print(4)
+print("hello mam \n")
+print("hello mam",65)
+print("and thats it", end=" thank you")
